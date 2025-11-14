@@ -4,3 +4,34 @@
 .env
 Dockerfile
 fly.toml
+
+# Ignore node modules and logs
+# node_modules
+# npm-debug.log
+# yarn-debug.log*
+# yarn-error.log*
+
+# # Ignore build cache
+# .cache
+# dist
+# build
+
+# # Ignore system files
+# .DS_Store
+# Thumbs.db
+
+# # Ignore git files
+# .git
+# .gitignore
+
+# # Ignore editor/IDE configs
+# .vscode
+# .idea
+
+# # Ignore Docker artifacts
+# .dockerignore
+# Dockerfile
+
+# # Ignore environment files
+# .env
+# .env.*

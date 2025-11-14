@@ -7,10 +7,18 @@ WORKDIR /app
 # Copy package files
 COPY package*.json ./
 
-RUN apt-get update && apt-get install -y fontconfig && rm -rf /var/lib/apt/lists/*
+# RUN apt-get update && apt-get install -y fontconfig && rm -rf /var/lib/apt/lists/*
+
+RUN apt-get -o Acquire::Check-Valid-Until=false -o Acquire::Check-Date=false update \
+    && apt-get install -y --no-install-recommends fontconfig \
+    && rm -rf /var/lib/apt/lists/*
+
+
 
 # Copy font từ project vào container
-COPY fonts/TimesNewRoman /usr/share/fonts/truetype/timesnewroman/
+COPY fonts/VN-Times /usr/share/fonts/truetype/vn-times/
+RUN fc-cache -fv
+
 
 ENV PLAYWRIGHT_BROWSERS_PATH=0
 

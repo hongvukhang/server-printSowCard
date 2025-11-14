@@ -1,4 +1,4 @@
-# fly.toml app configuration file generated for print-sow-card on 2025-09-07T22:11:11+07:00
+# fly.toml app configuration file generated for print-sow-card on 2025-09-21T19:39:50+07:00
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
@@ -7,7 +7,7 @@ app = 'print-sow-card'
 primary_region = 'sin'
 
 [build]
-
+  dockerfile = "Dockerfile"
 [http_service]
   internal_port = 5000
   force_https = true
